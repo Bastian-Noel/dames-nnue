@@ -7,7 +7,7 @@ use crate::moves::Move;
 /// with the rules of Spain, England and Italy.
 pub const DRAW_PLIES: u32 = if LONG_DRAW { 80 } else { 30 };
 /// The draw rules are those of Spain, England or Italy, not the Russian ones.
-pub const LONG_DRAW: bool = cfg!(any(feature = "espagne", feature = "angleterre", feature = "italie"));
+pub const LONG_DRAW: bool = cfg!(any(feature = "spain", feature = "england", feature = "italy"));
 
 /// Quiet plies that count as played when the board comes up. In Spain three
 /// kings have 12 moves to catch a lone king, not 40. The ending begins with a
@@ -15,7 +15,7 @@ pub const LONG_DRAW: bool = cfg!(any(feature = "espagne", feature = "angleterre"
 #[inline(always)]
 pub fn head_start(b: &Board) -> u32 {
     let three = |many: u32, lone: u32| many.count_ones() == 3 && lone.count_ones() == 1;
-    let ending = cfg!(feature = "espagne")
+    let ending = cfg!(feature = "spain")
         && b.kings.count_ones() == 4
         && b.occupied() == b.kings
         && (three(b.white, b.black) || three(b.black, b.white));

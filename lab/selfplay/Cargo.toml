@@ -10,10 +10,10 @@ license = "MIT"
 shashki = { path = "../../shashki", features = ["visited"] }
 
 [features]
-bresil = ["shashki/bresil"]
-espagne = ["shashki/espagne"]
-angleterre = ["shashki/angleterre"]
-italie = ["shashki/italie"]
+brazil = ["shashki/brazil"]
+spain = ["shashki/spain"]
+england = ["shashki/england"]
+italy = ["shashki/italy"]
 
 [lints.rust]
 unsafe_code = "forbid"

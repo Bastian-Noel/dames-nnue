@@ -1,4 +1,4 @@
-#![cfg(not(any(feature = "espagne", feature = "angleterre", feature = "italie")))]
+#![cfg(not(any(feature = "spain", feature = "england", feature = "italy")))]
 use shashki::{
     Position,
     game::{draw, result},

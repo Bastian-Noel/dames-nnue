@@ -3,7 +3,7 @@ name = "shashki"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.100"
-description = "A fast Russian draughts engine: bitboard move generation, NNUE evaluation, parallel search, endgame tables"
+description = "A fast draughts engine for five countries: bitboard move generation, NNUE evaluation, parallel search, endgame tables"
 license = "MIT"
 
 [lib]
@@ -18,14 +18,14 @@ path = "src/main.rs"
 # `Engine::visited`, for the generator of training data.
 visited = []
 # Brazilian rules: the largest capture is mandatory, and a man that only passes the last rank stays a man.
-bresil = []
+brazil = []
 # Spanish rules: men capture forward only, the capture takes the most pieces, then the most kings.
-espagne = []
+spain = []
 # English rules: men capture forward only, kings move one square, any capture may be chosen.
-angleterre = []
+england = []
 # Italian rules: as in England, but a man cannot capture a king, and the capture is the most pieces, by a king, the
 # most kings, the earliest king.
-italie = []
+italy = []
 
 [dependencies]
 

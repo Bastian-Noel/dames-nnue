@@ -1,17 +1,17 @@
-# Le moteur
+# The engine
 
-Copie modifiée de `shashki`, de [grok-rs/draughts](https://github.com/grok-rs/draughts) (MIT), version `65e90f5`. Nous avons ajouté les règles du Brésil, de l'Espagne, de l'Angleterre et de l'Italie, avec leurs tests.
+A modified copy of `shashki`, from [grok-rs/draughts](https://github.com/grok-rs/draughts) (MIT), version `65e90f5`. We added the rules of Brazil, Spain, England and Italy, with their tests.
 
-| Option de compilation | Règles |
+| Build option | Rules |
 |---|---|
-| aucune | Russie |
-| `--features bresil` | Brésil |
-| `--features espagne` | Espagne |
-| `--features angleterre` | Angleterre |
-| `--features italie` | Italie |
+| none | Russia |
+| `--features brazil` | Brazil |
+| `--features spain` | Spain |
+| `--features england` | England |
+| `--features italy` | Italy |
 
-Une seule option à la fois.
+Only one option at a time.
 
-**Vitesse.** Compilez depuis la racine du dépôt : `.cargo/config.toml` y active les instructions rapides de votre processeur. Sans elles, le moteur affiche « no vector instructions » et devient lent avec un cerveau. Un programme compilé ainsi peut ne pas marcher sur un processeur plus ancien.
+**Speed.** Build from the root of the repository: `.cargo/config.toml` turns on the fast instructions of your processor there. Without them the engine prints "no vector instructions" and becomes slow with a network. A program built this way may not run on an older processor.
 
-**Tests.** `cargo test --manifest-path shashki/Cargo.toml`, avec l'option du pays. Les tests écrits pour les règles russes sont ignorés pour les pays où ils ne valent pas.
+**Tests.** `cargo test --manifest-path shashki/Cargo.toml`, with the option of the country. Tests written for Russian rules are skipped for the countries where they do not apply.

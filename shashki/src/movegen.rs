@@ -7,11 +7,11 @@
 //!
 //! Every list holds each distinct *outcome* once (see [`Move`]).
 //!
-//! With the feature `bresil` the rules are Brazilian: only the captures that
+//! With the feature `brazil` the rules are Brazilian: only the captures that
 //! take the most pieces are legal, and a man is crowned only if its capture
 //! *ends* on the last rank.
 //!
-//! With `espagne`, `angleterre` or `italie` men capture forward only, so a man
+//! With `spain`, `england` or `italy` men capture forward only, so a man
 //! that reaches the last rank stops there and is crowned. In England and Italy
 //! a king moves and jumps one square; in Italy a man cannot take a king. What
 //! must be taken: anything in England, the most pieces and then the most kings
@@ -24,20 +24,20 @@ use crate::moves::{Move, MoveList};
 use crate::tables::line_entry;
 
 /// Brazilian rules instead of Russian ones.
-pub const BRESIL: bool = cfg!(feature = "bresil");
+pub const BRAZIL: bool = cfg!(feature = "brazil");
 /// Spanish rules.
-pub const ESPAGNE: bool = cfg!(feature = "espagne");
+pub const SPAIN: bool = cfg!(feature = "spain");
 /// English rules, also those of the United States.
-pub const ANGLETERRE: bool = cfg!(feature = "angleterre");
+pub const ENGLAND: bool = cfg!(feature = "england");
 /// Italian rules.
-pub const ITALIE: bool = cfg!(feature = "italie");
-const _: () = assert!(BRESIL as u8 + ESPAGNE as u8 + ANGLETERRE as u8 + ITALIE as u8 <= 1, "one country at a time");
+pub const ITALY: bool = cfg!(feature = "italy");
+const _: () = assert!(BRAZIL as u8 + SPAIN as u8 + ENGLAND as u8 + ITALY as u8 <= 1, "one country at a time");
 /// A man that reaches the last rank while capturing goes on as a king.
-pub const CROWNED_AT_ONCE: bool = !(BRESIL || ESPAGNE || ANGLETERRE || ITALIE);
+pub const CROWNED_AT_ONCE: bool = !(BRAZIL || SPAIN || ENGLAND || ITALY);
 /// Men capture backward too.
-const BACKWARD: bool = BRESIL || CROWNED_AT_ONCE;
+const BACKWARD: bool = BRAZIL || CROWNED_AT_ONCE;
 /// Kings move over any distance.
-pub const FLYING: bool = !(ANGLETERRE || ITALIE);
+pub const FLYING: bool = !(ENGLAND || ITALY);
 
 /// Squares from which a man could jump, one set per direction (in the order
 /// of `bitboard::step`), whether or not a man stands there.
@@ -69,7 +69,7 @@ fn man_jump_origins<S: Side>(b: &Board) -> [u32; 4] {
 /// The enemies that a man of `S` can take.
 #[inline(always)]
 fn prey<S: Side>(b: &Board) -> u32 {
-    if ITALIE { b.enemy::<S>() & !b.kings } else { b.enemy::<S>() }
+    if ITALY { b.enemy::<S>() & !b.kings } else { b.enemy::<S>() }
 }
 
 #[inline(always)]
@@ -152,7 +152,7 @@ fn list_or_count_captures<S: Side, const LIST: bool>(b: &Board, list: &mut MoveL
     if men & any != 0 {
         found = true;
         // Where the number of captured pieces does not decide alone, all are listed.
-        counted = if LIST || ESPAGNE || ITALIE {
+        counted = if LIST || SPAIN || ITALY {
             men_captures::<S, true>(men, origins, prey::<S>(b), occ, list)
         } else {
             men_captures::<S, false>(men, origins, prey::<S>(b), occ, list)
@@ -160,7 +160,7 @@ fn list_or_count_captures<S: Side, const LIST: bool>(b: &Board, list: &mut MoveL
     }
     if !FLYING {
         let kings = own & b.kings & union(jump_origins(enemy, !occ));
-        if ITALIE {
+        if ITALY {
             italian_choice(kings, b.kings, enemy, occ, list, start);
         } else {
             for sq in Bits(kings) {
@@ -176,10 +176,10 @@ fn list_or_count_captures<S: Side, const LIST: bool>(b: &Board, list: &mut MoveL
             king_captures(sq, targets, enemy, occ, list);
         }
     }
-    if ESPAGNE && list.len() - start > 1 {
+    if SPAIN && list.len() - start > 1 {
         list.keep_largest(start, b.kings);
     }
-    if BRESIL && list.len() - start + counted as usize > 1 && list.keep_largest(start, 0) > 1 {
+    if BRAZIL && list.len() - start + counted as usize > 1 && list.keep_largest(start, 0) > 1 {
         // The counted ones are single jumps.
         counted = 0;
     }

@@ -1,8 +1,8 @@
-//! Le moteur pour le navigateur. Le cerveau est un fichier à part, donné par la page.
+//! The engine for the browser. The network is a file of its own, given by the page.
 //!
-//! `reserve(n)` rend l'adresse de n octets à remplir ; ensuite `cerveau(n)` les
-//! lit comme un réseau, ou `joue(n, noeuds)` comme une position suivie des coups
-//! joués, une ligne chacun. La réponse est à l'adresse `reponse()`.
+//! `reserve(n)` returns the address of n bytes to fill. Then `load_network()`
+//! reads them as a network, or `play(nodes)` as a position followed by the moves
+//! played, one per line. The answer is at the address `answer()`.
 
 use shashki::{Engine, Limits, Network, Options, Position};
 use std::cell::RefCell;
@@ -28,32 +28,32 @@ pub extern "C" fn reserve(len: usize) -> *mut u8 {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn reponse() -> *const u8 {
+pub extern "C" fn answer() -> *const u8 {
     STATE.with_borrow(|s| s.output.as_ptr())
 }
 
-/// 1 si le réseau est lisible.
+/// 1 if the network can be read.
 #[unsafe(no_mangle)]
-pub extern "C" fn cerveau() -> u32 {
+pub extern "C" fn load_network() -> u32 {
     STATE.with_borrow_mut(|s| {
-        // Un par chargement de page : le garder pour toujours ne coûte rien.
+        // One per page load: keeping it forever costs nothing.
         let bytes: &'static [u8] = Vec::leak(std::mem::take(&mut s.input));
         s.network = Network::from_static(bytes).ok().map(Arc::new);
         s.network.is_some() as u32
     })
 }
 
-/// Longueur de la réponse, « coup, score, profondeur, positions vues, coups légaux » ligne à ligne ; 0 si la demande est mauvaise.
+/// Length of the answer, « move, score, depth, positions seen, legal moves », one per line; 0 if the request is wrong.
 #[unsafe(no_mangle)]
-pub extern "C" fn joue(nodes: u32) -> usize {
+pub extern "C" fn play(nodes: u32) -> usize {
     STATE.with_borrow_mut(|s| {
         let request = std::mem::take(&mut s.input);
-        s.output = std::str::from_utf8(&request).ok().and_then(|r| answer(r, s.network.clone(), nodes)).unwrap_or_default();
+        s.output = std::str::from_utf8(&request).ok().and_then(|r| best(r, s.network.clone(), nodes)).unwrap_or_default();
         s.output.len()
     })
 }
 
-fn answer(request: &str, network: Option<Arc<Network>>, nodes: u32) -> Option<String> {
+fn best(request: &str, network: Option<Arc<Network>>, nodes: u32) -> Option<String> {
     let mut lines = request.lines();
     let start: Position = lines.next()?.parse().ok()?;
     let (mut p, mut moves) = (start, Vec::new());

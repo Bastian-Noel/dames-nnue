@@ -1,3 +1,3 @@
-# SIMD simple : plus largement accepté par les navigateurs que relaxed-simd.
+# Plain SIMD: more browsers accept it than relaxed-simd.
 [target.wasm32-unknown-unknown]
 rustflags = ["-C", "target-feature=+simd128"]

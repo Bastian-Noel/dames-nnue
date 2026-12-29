@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "dames"
+name = "draughts"
 version = "0.1.0"
 dependencies = [
  "shashki",

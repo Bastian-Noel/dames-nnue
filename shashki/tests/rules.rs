@@ -1,5 +1,5 @@
 //! Rule by rule: positions with all their legal moves.
-#![cfg(not(any(feature = "bresil", feature = "espagne", feature = "angleterre", feature = "italie")))]
+#![cfg(not(any(feature = "brazil", feature = "spain", feature = "england", feature = "italy")))]
 
 use shashki::board::Position;
 use std::collections::BTreeSet;

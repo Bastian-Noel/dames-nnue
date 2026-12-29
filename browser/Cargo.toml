@@ -1,5 +1,5 @@
 [package]
-name = "dames"
+name = "draughts"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
@@ -9,10 +9,10 @@ publish = false
 crate-type = ["cdylib"]
 
 [features]
-bresil = ["shashki/bresil"]
-espagne = ["shashki/espagne"]
-angleterre = ["shashki/angleterre"]
-italie = ["shashki/italie"]
+brazil = ["shashki/brazil"]
+spain = ["shashki/spain"]
+england = ["shashki/england"]
+italy = ["shashki/italy"]
 
 [dependencies]
 shashki = { path = "../shashki" }

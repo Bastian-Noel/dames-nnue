@@ -1,25 +1,25 @@
-# Crédits
+# Credits
 
-## Ce qui a servi à construire les cerveaux
+## What helped to build the networks
 
-| Projet | Licence | Rôle |
+| Project | Licence | Role |
 |---|---|---|
-| [grok-rs/draughts](https://github.com/grok-rs/draughts), version `65e90f5` | MIT | le moteur `shashki` et le code de `lab/`, que nous avons modifiés |
-| Champion 1, du même projet | MIT | cerveau de départ de la Russie |
-| Champion 5, du même projet | MIT | a joué des parties d'exemple pour la Russie et le Brésil |
-| [Positions publiques](https://www.kaggle.com/datasets/dromix/russian-draughts-self-play-positions), du même projet | MIT | une partie des positions apprises par la Russie |
-| [Marcher](https://github.com/Stermere/Checkers-Engine), Collin Kees | MIT | a noté des positions pour l'Angleterre |
+| [grok-rs/draughts](https://github.com/grok-rs/draughts), version `65e90f5` | MIT | the `shashki` engine and the code in `lab/`, which we modified |
+| Champion 1, same project | MIT | starting network for Russia |
+| Champion 5, same project | MIT | played example games for Russia and Brazil |
+| [Public positions](https://www.kaggle.com/datasets/dromix/russian-draughts-self-play-positions), same project | MIT | part of the positions learned by Russia |
+| [Marcher](https://github.com/Stermere/Checkers-Engine), Collin Kees | MIT | scored positions for England |
 
-Nos changements au moteur : les règles du Brésil, de l'Espagne, de l'Angleterre et de l'Italie, et leurs tests. Au code d'entraînement : repartir d'un cerveau existant.
+Our changes to the engine: the rules of Brazil, Spain, England and Italy, and their tests. To the training code: starting again from an existing network.
 
-## Ce qui a seulement servi à mesurer le niveau
+## What only served to measure strength
 
-Aucun code, aucune note et aucune partie de ces moteurs n'est entré dans les cinq cerveaux publiés ici.
+No code, no score and no game from these engines went into the five networks published here.
 
-| Moteur | Auteur | Pays |
+| Engine | Author | Country |
 |---|---|---|
-| [Soberana](https://github.com/JefteHub/soberana) | JefteHub | Brésil |
-| [Checkers System Tal](https://github.com/Chris-Whittington-Chess/Checkers-System-Tal) | Chris Whittington | Angleterre |
-| [KestoG 1.4](https://github.com/rhalbersma/kestog) | Kestutis Gasaitis | Russie |
-| [Kallisto 4](https://igorkorshunov.narod.ru/Draughts/) | Igor Korshunov | Russie, Brésil |
-| KingsRow, version italienne | Ed Gilbert | Italie |
+| [Soberana](https://github.com/JefteHub/soberana) | JefteHub | Brazil |
+| [Checkers System Tal](https://github.com/Chris-Whittington-Chess/Checkers-System-Tal) | Chris Whittington | England |
+| [KestoG 1.4](https://github.com/rhalbersma/kestog) | Kestutis Gasaitis | Russia |
+| [Kallisto 4](https://igorkorshunov.narod.ru/Draughts/) | Igor Korshunov | Russia, Brazil |
+| KingsRow, Italian version | Ed Gilbert | Italy |

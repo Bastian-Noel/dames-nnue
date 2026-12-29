@@ -183,7 +183,7 @@ mod tests {
 
     /// Three kings against one: fourteen moves with the lone king off the long diagonal and the fifteenth with it on.
     #[test]
-    #[cfg_attr(any(feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "draws of Russian rules")]
+    #[cfg_attr(any(feature = "spain", feature = "england", feature = "italy"), ignore = "draws of Russian rules")]
     fn fifteen_moves_count_on_the_long_diagonal_too() {
         let lone = ["b8", "d8", "f8", "a7", "c7", "e7", "h6", "a5", "a3", "b4"];
         let mut history: Vec<Position> = (0..29)

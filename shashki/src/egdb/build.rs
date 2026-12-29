@@ -532,7 +532,7 @@ mod tests {
     use super::*;
 
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn small_tables_are_consistent_and_damage_is_noticed() {
         let dir = std::env::temp_dir().join(format!("shashki-tables-{}", std::process::id()));
         build(&dir, 3, 2).unwrap();

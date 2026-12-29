@@ -1383,7 +1383,7 @@ mod tests {
     /// `known`, which skips what cannot apply, finds the same draws as the
     /// rules in random games with few pieces.
     #[test]
-    #[cfg_attr(any(feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "draws of Russian rules")]
+    #[cfg_attr(any(feature = "spain", feature = "england", feature = "italy"), ignore = "draws of Russian rules")]
     fn draws_are_those_of_the_rules() {
         let table = Table::new(64).unwrap();
         let shared =
@@ -1432,7 +1432,7 @@ mod tests {
     }
 
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn order_is_a_sort() {
         let p: Position = "W:WKd4,Kg3,Kb2:Ba7".parse().unwrap();
         let mut list = MoveList::new();

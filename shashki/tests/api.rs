@@ -16,7 +16,7 @@ fn types_cross_threads() {
 }
 
 #[test]
-#[cfg_attr(any(feature = "bresil", feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "made for Russian rules")]
+#[cfg_attr(any(feature = "brazil", feature = "spain", feature = "england", feature = "italy"), ignore = "made for Russian rules")]
 fn errors_tell_what_to_do() {
     let p: Position = "W:Wd2:Bc3,e3,c5,e5,g3".parse().unwrap();
     assert!(matches!(p.parse_move("d9-e3"), Err(ParseError::NotAMove(_))));

@@ -80,7 +80,7 @@ fn fixed_limits_are_deterministic_and_exact() {
 /// search. They change when it is meant to, and then must be written down
 /// anew; work on its speed must leave them as they are.
 #[test]
-#[cfg_attr(any(feature = "bresil", feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "made for Russian rules")]
+#[cfg_attr(any(feature = "brazil", feature = "spain", feature = "england", feature = "italy"), ignore = "made for Russian rules")]
 fn the_benchmark_is_the_same() {
     let expected = [
         ("W:Wa1,c1,e1,g1,b2,d2,f2,h2,a3,c3,e3,g3:Bb6,d6,f6,h6,a7,c7,e7,g7,b8,d8,f8,h8", 154221, 1, "c3-b4"),
@@ -164,7 +164,7 @@ fn plain(p: &Position, depth: u32, mut alpha: i32, beta: i32) -> i32 {
 /// Reductions and pruning may delay a combination but must not hide it: what
 /// wins two men by force within nine plies, the engine sees at depth 12.
 #[test]
-#[cfg_attr(any(feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "made for Russian rules")]
+#[cfg_attr(any(feature = "spain", feature = "england", feature = "italy"), ignore = "made for Russian rules")]
 fn finds_combinations() {
     let mut rng = Rng(41);
     let mut engine = Engine::new(&Options { hash_kb: 8 << 10, ..Default::default() }).unwrap();

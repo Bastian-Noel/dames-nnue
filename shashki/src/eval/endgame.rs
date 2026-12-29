@@ -768,7 +768,7 @@ mod tests {
     /// Won by method whenever a king of ours stands on the main road, also
     /// before it does; found wrong by the tables, offline.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn the_road_is_ours_or_held() {
         let score = |fen: &str| {
             let p: Position = fen.parse().unwrap();
@@ -843,7 +843,7 @@ mod tests {
     }
 
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn the_guide_pushes_the_king_off_its_lines() {
         let guided = |fen: &str| {
             let p: Position = fen.parse().unwrap();
@@ -980,7 +980,7 @@ mod tests {
 
     /// Four pieces need no main road, three do.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn a_spare_piece_wins_wherever_the_lone_king_stands() {
         for (four, three) in [("W:WKc5,Kf4,Kd2,a3:BKe5", "W:WKc5,Kf4,Kd2:BKe5"), ("B:WKg1,Kc1,a3,c3:BKh8", "B:WKg1,Kc1,a3:BKh8")]
         {
@@ -1050,7 +1050,7 @@ mod tests {
     /// The search looks further when a lone king has at most two ways to go, and
     /// only if the game is about a lone king already.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn a_lone_king_with_two_ways_is_hemmed() {
         let board = |fen: &str| fen.parse::<Position>().unwrap().board;
         let hemmed = |root: &str, fen: &str| {

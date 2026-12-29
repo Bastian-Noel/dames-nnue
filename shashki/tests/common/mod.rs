@@ -95,14 +95,14 @@ fn extend(
     if options.is_empty() {
         if !taken.is_empty() {
             let captured = taken.iter().fold(0, |m, &(r, f)| m | 1u32 << square(f as u32, r as u32));
-            let crowned = king || cfg!(feature = "bresil") && here.0 == last_rank(side);
+            let crowned = king || cfg!(feature = "brazil") && here.0 == last_rank(side);
             out.insert(pack(from, here, captured, crowned, true));
         }
         return;
     }
     for (victim, landings) in options {
         taken.push(victim);
-        let becomes = |l: (i32, i32)| king || !cfg!(feature = "bresil") && l.0 == last_rank(side);
+        let becomes = |l: (i32, i32)| king || !cfg!(feature = "brazil") && l.0 == last_rank(side);
         let going_on: Vec<_> =
             landings.iter().copied().filter(|&l| !jumps(g, l.0, l.1, side, becomes(l), taken).is_empty()).collect();
         let allowed = if going_on.is_empty() { landings } else { going_on };
@@ -151,7 +151,7 @@ pub fn reference_moves(b: &Board, side: Color) -> BTreeSet<u64> {
             }
         }
     }
-    if cfg!(feature = "bresil") {
+    if cfg!(feature = "brazil") {
         let most = captures.iter().map(|&m| Move(m).captured().count_ones()).max().unwrap_or(0);
         captures.retain(|&m| Move(m).captured().count_ones() == most);
     }

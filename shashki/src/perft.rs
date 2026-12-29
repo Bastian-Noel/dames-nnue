@@ -29,7 +29,7 @@ mod tests {
     use super::*;
 
     #[test]
-    #[cfg_attr(any(feature = "bresil", feature = "espagne", feature = "angleterre", feature = "italie"), ignore = "counts of Russian rules")]
+    #[cfg_attr(any(feature = "brazil", feature = "spain", feature = "england", feature = "italy"), ignore = "counts of Russian rules")]
     fn initial_position() {
         let expected = [1, 7, 49, 302, 1469, 7482, 37986, 190146, 929899];
         for (depth, &n) in expected.iter().enumerate() {

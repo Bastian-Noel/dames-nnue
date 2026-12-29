@@ -2,7 +2,7 @@
 //!
 //! `SHASHKI_FUZZ=100 cargo test --release --test movegen` runs 100 times as
 //! many positions as the default.
-#![cfg(not(any(feature = "espagne", feature = "angleterre", feature = "italie")))]
+#![cfg(not(any(feature = "spain", feature = "england", feature = "italy")))]
 
 mod common;
 

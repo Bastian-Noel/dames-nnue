@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="840" height="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="840" height="192" rx="8" fill="#191919"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#efefef">One network: 18,054 numbers, 36 KB</text>
+<rect x="24" y="56" width="168" height="116" rx="8" fill="none" stroke="#9c9c9c" stroke-width="1"/>
+<text x="108" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#efefef">The board</text>
+<text x="108" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#efefef">128 inputs</text>
+<text x="108" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">men and kings,</text>
+<text x="108" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">ours and theirs</text>
+<path d="M198 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#9c9c9c" stroke-width="1.5"/>
+<rect x="232" y="56" width="168" height="116" rx="8" fill="none" stroke="#3987e5" stroke-width="2"/>
+<text x="316" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#efefef">2 × 128 sums</text>
+<text x="316" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#efefef">one per player</text>
+<text x="316" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">updated</text>
+<text x="316" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">at every move</text>
+<path d="M406 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#9c9c9c" stroke-width="1.5"/>
+<rect x="440" y="56" width="168" height="116" rx="8" fill="none" stroke="#9c9c9c" stroke-width="1"/>
+<text x="524" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#efefef">Clipped square</text>
+<text x="524" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#efefef">256 values</text>
+<text x="524" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">the only</text>
+<text x="524" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">non-linear step</text>
+<path d="M614 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#9c9c9c" stroke-width="1.5"/>
+<rect x="648" y="56" width="168" height="116" rx="8" fill="none" stroke="#9c9c9c" stroke-width="1"/>
+<text x="732" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#efefef">1 score</text>
+<text x="732" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#efefef">6 sets of weights</text>
+<text x="732" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">chosen by the</text>
+<text x="732" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#9c9c9c">number of pieces</text>
+</svg>

@@ -513,7 +513,7 @@ mod tests {
     /// second leave a lone king deep in its searches: what the searches say stays
     /// the same, but not which boards they evaluate.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn endgame_principles_leave_other_positions_alone() {
         let run = |endgame| {
             games(&mut Engine::new(&Options { endgame, hash_kb: 4 << 10, ..Default::default() }).unwrap(), &Limits::nodes(20_000))
@@ -559,7 +559,7 @@ mod tests {
 
     /// The king is given on f6, and the one that takes it is locked in on g7.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn a_locked_king_ends_the_search() {
         let press = "W:WKf4,Kh4,Ke7:BKa1,h8";
         assert!(score(press, &[], true) > 6000);
@@ -569,7 +569,7 @@ mod tests {
     /// The key set-up against a man on a3 counts as won before the game has
     /// reached it, and not from then on.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn a_goal_counts_until_it_is_reached() {
         let before = "W:WKe5,Kg1,c3:BKh6,a3";
         assert!((2400..=2500).contains(&score(before, &[], true)), "{}", score(before, &[], true));
@@ -687,7 +687,7 @@ mod tests {
     /// an ending alone: the stronger searches as without it, a new mode in the
     /// same game starts with an empty table.
     #[test]
-    #[cfg_attr(any(feature = "angleterre", feature = "italie"), ignore = "needs flying kings")]
+    #[cfg_attr(any(feature = "england", feature = "italy"), ignore = "needs flying kings")]
     fn only_the_weaker_side_asks_the_network_for_endings() {
         let plain = Options { hash_kb: 1 << 10, network: Some(constant(50)), endgame: true, ..Default::default() };
         let with = Options { end_network: Some(constant(1300)), end_weaker: true, ..plain.clone() };
