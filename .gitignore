@@ -1,0 +1,6 @@
+target/
+__pycache__/
+*.npz
+/positions*
+/donnees.json
+/nouveau.bin

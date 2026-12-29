@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="840" height="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="840" height="192" rx="8" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Un cerveau : 18 054 nombres, 36 Ko</text>
+<rect x="24" y="56" width="168" height="116" rx="8" fill="none" stroke="#666666" stroke-width="1"/>
+<text x="108" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#191919">Le plateau</text>
+<text x="108" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#191919">128 entrées</text>
+<text x="108" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">pions et dames,</text>
+<text x="108" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">à nous et en face</text>
+<path d="M198 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#666666" stroke-width="1.5"/>
+<rect x="232" y="56" width="168" height="116" rx="8" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<text x="316" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#191919">2 × 128 sommes</text>
+<text x="316" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#191919">une par joueur</text>
+<text x="316" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">mises à jour</text>
+<text x="316" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">à chaque coup</text>
+<path d="M406 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#666666" stroke-width="1.5"/>
+<rect x="440" y="56" width="168" height="116" rx="8" fill="none" stroke="#666666" stroke-width="1"/>
+<text x="524" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#191919">Carré borné</text>
+<text x="524" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#191919">256 valeurs</text>
+<text x="524" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">le seul calcul</text>
+<text x="524" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">non linéaire</text>
+<path d="M614 114h26m-7 -6l7 6l-7 6" fill="none" stroke="#666666" stroke-width="1.5"/>
+<rect x="648" y="56" width="168" height="116" rx="8" fill="none" stroke="#666666" stroke-width="1"/>
+<text x="732" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="#191919">1 note</text>
+<text x="732" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#191919">6 jeux de poids</text>
+<text x="732" y="132" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">choisis selon le</text>
+<text x="732" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#666666">nombre de pièces</text>
+</svg>
