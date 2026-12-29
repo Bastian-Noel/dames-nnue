@@ -20,11 +20,25 @@ Trait plein : le cerveau de départ. Pointillé : un programme plus fort dont le
 
 | Étape | Matériel | Durée |
 |---|---|---|
-| 20 millions de positions, 5 000 positions calculées par coup | 88 fils de processeur | 2 à 3 min |
-| 4 élèves apprennent ensemble | 1 RTX 5070 | 12 à 18 min |
-| Match de 2 000 parties, 20 ms par coup | 20 cœurs | 5 min |
+| 20 millions de positions, 5 000 positions calculées par coup | 88 fils de processeur | 2 à 5 min |
+| 4 élèves apprennent ensemble | 1 RTX 5070 | 12 ou 18 min |
+| Match de 2 000 parties, 20 ms par coup | 20 cœurs | 3 à 5 min |
 
 Trois élèves partent du champion, plus ou moins vite, et un repart de zéro. On garde celui qui se trompe le moins sur des positions mises de côté, puis il joue le match.
+
+## Le temps par pays
+
+Étapes sans gain comprises. Le temps total va de la première partie au dernier match. Les pays se partageaient le même serveur (128 fils, 6 RTX 5070) : seul, un pays irait plus vite.
+
+| Pays | Étapes d'apprentissage | Temps de carte graphique | Temps total |
+|---|---|---|---|
+| Russie | 18 + 12 + 12 min | 43 min | 1 h 05 |
+| Brésil | 18 + 12 + 12 min | 43 min | 1 h 30 |
+| Espagne | 18 + 12 + 12 min | 43 min | 2 h |
+| Italie | 4 × 12 min | 49 min | 1 h 40 |
+| Angleterre | 2 × 12 min, puis 4 × 18 min en même temps | 1 h 37 | 2 h 50 |
+
+Ne sont pas comptés : la première version du Brésil, faite avant sur un PC, et les cerveaux qui ont servi de départ aux autres pays.
 
 ## Ce que chaque tour a donné
 
@@ -46,6 +60,7 @@ En gras, le cerveau publié. La formule est l'évaluation écrite à la main du 
 - **Le premier tour rapporte presque tout.** Au troisième, il n'y a plus de gain sûr.
 - **Partir d'un pays voisin marche bien** : l'Espagne est partie du Brésil, l'Italie de l'Angleterre.
 - **Plus gros n'est pas mieux** : à 256 de large, le cerveau juge mieux mais le moteur calcule environ 10 % de positions en moins.
+- **Apprendre 12 min au lieu de 6 aide à peine** : +5 ± 4,5 Elo, mesuré au Brésil.
 - **Un professeur débloque un pays arrêté** : l'Angleterre ne progressait plus seule. Le meilleur élève a appris d'un mélange de ses propres notes et de celles du professeur.
 
 ## Entraîner le vôtre

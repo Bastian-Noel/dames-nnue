@@ -16,7 +16,8 @@ Cinq petits cerveaux pour jouer aux dames sur 64 cases, un par pays, et le moteu
 | Taille du cerveau | **128** de large, 18 054 nombres | 256 n'a pas donné de gain sûr et calcule moins vite |
 | Poids du fichier | **36 224 octets** | se charge tout de suite, même sur téléphone |
 | Un cerveau par pays | 5 fichiers | les règles changent la valeur des positions |
-| Temps d'apprentissage | **12 à 18 min** sur une RTX 5070 | 6 min ne suffisaient pas |
+| Temps d'apprentissage | **43 min à 1 h 37** de RTX 5070 par pays | plusieurs étapes de 12 ou 18 min, avec 4 élèves à chaque fois |
+| Temps total | **1 h 05 à 2 h 50** par pays, sur un serveur loué | parties, apprentissage et matchs compris |
 | Positions apprises | 20 à 100 millions à la fois | tirées de parties entre programmes, aucune partie humaine |
 | Temps de jeu des tests | 20 ms par coup | environ 19 demi-coups d'avance |
 | Pour remplacer un champion | gain plus grand que la marge, sur 2 000 parties | évite de garder un coup de chance |
