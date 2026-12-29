@@ -18,6 +18,8 @@ Measured on 29 December 2026. One thread, 16 MB of memory on our side, the first
 | International | Scan 3.1 | 20 ms | 1,000 | 244 / 726 / 30 | **+76 ± 11** |
 | International, other openings | Scan 3.1 | 20 ms | 1,000 | 266 / 698 / 36 | **+81 ± 10** |
 | International | Scan 3.1 | 100 ms | 600 | 100 / 491 / 9 | **+53 ± 11** |
+| France, same network, other openings | Scan 3.1 | 20 ms | 1,000 | 280 / 677 / 43 | **+84 ± 12** |
+| France, same network, other openings | Scan 3.1 | 100 ms | 600 | 87 / 495 / 18 | **+40 ± 11** |
 | England, previous version | Checkers System Tal | 20 ms | 2,000 | 262 / 1,114 / 624 | −64 ± 8 |
 | England, previous version | Checkers System Tal | 100 ms | 600 | 66 / 369 / 165 | −58 ± 12 |
 
@@ -58,4 +60,4 @@ The engine's moves were compared with those of a separately written rules progra
 | Spain | the longest, then the most kings | no | flying |
 | England | free choice | no | one square |
 | Italy | the longest, then other priorities | no, and never a king | one square |
-| International, 100 squares | the longest | yes | flying |
+| International and France, 100 squares | the longest | yes | flying |

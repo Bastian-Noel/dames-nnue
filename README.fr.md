@@ -32,6 +32,7 @@ Six petits cerveaux pour jouer aux dames, et les moteurs qui les font tourner : 
 | Angleterre | [`england.bin`](models/england.bin) | +164 ± 14, puis +73 ± 7 sur cette version | juste devant Marcher, égalité avec Checkers System Tal |
 | Italie | [`italy.bin`](models/italy.bin) | +246 ± 17 | égalité avec KingsRow |
 | **International**, 100 cases | [`international.bin`](models/international.bin) | plus de +557, puis +14 ± 6 | devant Scan 3.1, en parties rapides |
+| **France**, 100 cases | le même fichier, [`international.bin`](models/international.bin) | le même cerveau | devant Scan 3.1, en parties rapides |
 
 L'Elo compare ici des programmes entre eux. Ce n'est pas un classement humain. Détails et limites, en anglais : [Résultats](docs/RESULTS.md).
 
@@ -54,7 +55,7 @@ go movetime 1000
 
 Les autres pays : `--features brazil`, `spain` ou `england`. Sans option, ce sont les règles russes. **Le cerveau et l'option doivent être du même pays.**
 
-Les dames internationales ont leur propre moteur :
+Les dames internationales ont leur propre moteur, qui sert aussi pour la France, avec les mêmes règles :
 
 ```
 cargo build --release --manifest-path international/Cargo.toml
@@ -100,7 +101,7 @@ flowchart LR
 | [`lab/`](lab) | le code qui crée les positions et entraîne un cerveau |
 | [`docs/`](docs) | [Entraînement](docs/TRAINING.md) · [Résultats](docs/RESULTS.md) · [Navigateur](docs/BROWSER.md) |
 
-**Ce qui n'y est pas :** les positions d'entraînement, l'enchaînement exact des étapes et tous nos réglages, et le code qui branche les moteurs adverses. Ce dépôt permet d'utiliser les cerveaux et d'en entraîner d'autres, pas de refaire ceux-ci à l'identique. Un cerveau pour les règles françaises est encore en entraînement.
+**Ce qui n'y est pas :** les positions d'entraînement, l'enchaînement exact des étapes et tous nos réglages, et le code qui branche les moteurs adverses. Ce dépôt permet d'utiliser les cerveaux et d'en entraîner d'autres, pas de refaire ceux-ci à l'identique.
 
 ## Merci à
 

@@ -16,7 +16,7 @@ flowchart TD
   S[Scan, GPL-3] -.teaches.-> N
 ```
 
-Solid line: the network it started from. Dotted line: a stronger program whose games or scores served as examples. Italy started from the first English version, before the help of Marcher. International learned from games played by Scan and from our own games scored by Scan.
+Solid line: the network it started from. Dotted line: a stronger program whose games or scores served as examples. Italy started from the first English version, before the help of Marcher. International learned from games played by Scan and from our own games scored by Scan. France started from International, and its student brought no certain gain: it keeps the same network.
 
 ## The main steps
 
@@ -56,6 +56,7 @@ Gain over the previous champion, over 2,000 games.
 | England | +180 ± 11, against the formula | 0 ± 7, stop | | |
 | England, with Marcher | | **+73 ± 7** | −1 ± 6, stop | |
 | International, with Scan | more than +557, against the formula | **+14 ± 6** | not played | |
+| France, with Scan | starts from International | +2 ± 5, stop | | |
 
 In bold, the published network. The formula is the engine's hand-written evaluation, without a network.
 

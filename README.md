@@ -32,6 +32,7 @@ Six small neural networks that play draughts (checkers), and the engines that ru
 | England | [`england.bin`](models/england.bin) | +164 ± 14, then +73 ± 7 over that version | just ahead of Marcher, level with Checkers System Tal |
 | Italy | [`italy.bin`](models/italy.bin) | +246 ± 17 | level with KingsRow |
 | **International**, 100 squares | [`international.bin`](models/international.bin) | more than +557, then +14 ± 6 | ahead of Scan 3.1, at fast time controls |
+| **France**, 100 squares | the same file, [`international.bin`](models/international.bin) | the same network | ahead of Scan 3.1, at fast time controls |
 
 Elo compares programs with each other here. It is not a human rating. Details and limits: [Results](docs/RESULTS.md).
 
@@ -54,7 +55,7 @@ go movetime 1000
 
 Other countries: `--features brazil`, `spain` or `england`. With no feature, the rules are Russian. **The network and the feature must be of the same country.**
 
-International draughts has an engine of its own:
+International draughts has an engine of its own, which also serves for France, with the same rules:
 
 ```
 cargo build --release --manifest-path international/Cargo.toml
@@ -100,7 +101,7 @@ flowchart LR
 | [`lab/`](lab) | the code that makes positions and trains a network |
 | [`docs/`](docs) | [Training](docs/TRAINING.md) · [Results](docs/RESULTS.md) · [Browser](docs/BROWSER.md) |
 
-**What is not here:** the training positions, the exact sequence of steps and all our settings, and the code that connects the opposing engines. This repository lets you use the networks and train others, not rebuild these ones exactly. A network for the French rules is still in training.
+**What is not here:** the training positions, the exact sequence of steps and all our settings, and the code that connects the opposing engines. This repository lets you use the networks and train others, not rebuild these ones exactly.
 
 ## Thanks to
 
