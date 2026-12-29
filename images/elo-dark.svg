@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" width="840" height="450" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<rect width="840" height="450" rx="8" fill="#191919"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 488" width="840" height="488" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="840" height="488" rx="8" fill="#191919"/>
 <text x="24" y="32" font-size="18" font-weight="600" fill="#efefef">Against public engines</text>
 <text x="24" y="54" font-size="13" fill="#9c9c9c">Elo of our networks, with the 95% margin. Right of zero: ours are stronger.</text>
-<line x1="330.0" x2="330.0" y1="74" y2="388" stroke="#303030" stroke-width="1"/>
-<text x="330.0" y="408" font-size="12" text-anchor="middle" fill="#9c9c9c">−100</text>
-<line x1="455.0" x2="455.0" y1="74" y2="388" stroke="#9c9c9c" stroke-width="1"/>
-<text x="455.0" y="408" font-size="12" text-anchor="middle" fill="#9c9c9c">0</text>
-<line x1="580.0" x2="580.0" y1="74" y2="388" stroke="#303030" stroke-width="1"/>
-<text x="580.0" y="408" font-size="12" text-anchor="middle" fill="#9c9c9c">+100</text>
-<line x1="705.0" x2="705.0" y1="74" y2="388" stroke="#303030" stroke-width="1"/>
-<text x="705.0" y="408" font-size="12" text-anchor="middle" fill="#9c9c9c">+200</text>
+<line x1="330.0" x2="330.0" y1="74" y2="426" stroke="#303030" stroke-width="1"/>
+<text x="330.0" y="446" font-size="12" text-anchor="middle" fill="#9c9c9c">−100</text>
+<line x1="455.0" x2="455.0" y1="74" y2="426" stroke="#9c9c9c" stroke-width="1"/>
+<text x="455.0" y="446" font-size="12" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="580.0" x2="580.0" y1="74" y2="426" stroke="#303030" stroke-width="1"/>
+<text x="580.0" y="446" font-size="12" text-anchor="middle" fill="#9c9c9c">+100</text>
+<line x1="705.0" x2="705.0" y1="74" y2="426" stroke="#303030" stroke-width="1"/>
+<text x="705.0" y="446" font-size="12" text-anchor="middle" fill="#9c9c9c">+200</text>
 <text x="24" y="101" font-size="14" fill="#efefef"><tspan font-weight="600">Russia</tspan> · KestoG 1.4<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
 <line x1="717.5" x2="745.0" y1="96" y2="96" stroke="#3987e5" stroke-width="2"/>
 <circle cx="731.25" cy="96" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
@@ -22,25 +22,29 @@
 <line x1="608.75" x2="651.25" y1="172" y2="172" stroke="#3987e5" stroke-width="2"/>
 <circle cx="630.0" cy="172" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
 <text x="661.25" y="177" font-size="13" fill="#efefef">+140 ± 17</text>
-<text x="24" y="215" font-size="14" fill="#efefef"><tspan font-weight="600">International*</tspan> · Scan 3.1<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
-<line x1="536.25" x2="563.75" y1="210" y2="210" stroke="#3987e5" stroke-width="2"/>
-<circle cx="550.0" cy="210" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
-<text x="573.75" y="215" font-size="13" fill="#efefef">+76 ± 11</text>
-<text x="24" y="253" font-size="14" fill="#efefef"><tspan font-weight="600">England*</tspan> · Marcher<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
-<line x1="460.0" x2="475.0" y1="248" y2="248" stroke="#3987e5" stroke-width="2"/>
-<circle cx="467.5" cy="248" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
-<text x="485.0" y="253" font-size="13" fill="#efefef">+10 ± 6</text>
-<text x="24" y="291" font-size="14" fill="#efefef"><tspan font-weight="600">England</tspan> · Checkers System Tal<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
-<line x1="452.5" x2="470.0" y1="286" y2="286" stroke="#9c9c9c" stroke-width="2"/>
-<circle cx="461.25" cy="286" r="6" fill="#9c9c9c" stroke="#191919" stroke-width="2"/>
-<text x="480.0" y="291" font-size="13" fill="#efefef">+5 ± 7</text>
-<text x="24" y="329" font-size="14" fill="#efefef"><tspan font-weight="600">Italy</tspan> · KingsRow<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
-<line x1="446.25" x2="461.25" y1="324" y2="324" stroke="#9c9c9c" stroke-width="2"/>
-<circle cx="453.75" cy="324" r="6" fill="#9c9c9c" stroke="#191919" stroke-width="2"/>
-<text x="471.25" y="329" font-size="13" fill="#efefef">−1 ± 6</text>
-<text x="24" y="367" font-size="14" fill="#efefef"><tspan font-weight="600">Brazil</tspan> · Soberana<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
-<line x1="441.25" x2="453.75" y1="362" y2="362" stroke="#e66767" stroke-width="2"/>
-<circle cx="447.5" cy="362" r="6" fill="#e66767" stroke="#191919" stroke-width="2"/>
-<text x="463.75" y="367" font-size="13" fill="#efefef">−6 ± 5</text>
-<text x="24" y="434" font-size="12" fill="#9c9c9c">* This opponent was also the teacher of our network.</text>
+<text x="24" y="215" font-size="14" fill="#efefef"><tspan font-weight="600">France*</tspan> · Scan 3.1<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="545.0" x2="575.0" y1="210" y2="210" stroke="#3987e5" stroke-width="2"/>
+<circle cx="560.0" cy="210" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
+<text x="585.0" y="215" font-size="13" fill="#efefef">+84 ± 12</text>
+<text x="24" y="253" font-size="14" fill="#efefef"><tspan font-weight="600">International*</tspan> · Scan 3.1<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="536.25" x2="563.75" y1="248" y2="248" stroke="#3987e5" stroke-width="2"/>
+<circle cx="550.0" cy="248" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
+<text x="573.75" y="253" font-size="13" fill="#efefef">+76 ± 11</text>
+<text x="24" y="291" font-size="14" fill="#efefef"><tspan font-weight="600">England*</tspan> · Marcher<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="460.0" x2="475.0" y1="286" y2="286" stroke="#3987e5" stroke-width="2"/>
+<circle cx="467.5" cy="286" r="6" fill="#3987e5" stroke="#191919" stroke-width="2"/>
+<text x="485.0" y="291" font-size="13" fill="#efefef">+10 ± 6</text>
+<text x="24" y="329" font-size="14" fill="#efefef"><tspan font-weight="600">England</tspan> · Checkers System Tal<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="452.5" x2="470.0" y1="324" y2="324" stroke="#9c9c9c" stroke-width="2"/>
+<circle cx="461.25" cy="324" r="6" fill="#9c9c9c" stroke="#191919" stroke-width="2"/>
+<text x="480.0" y="329" font-size="13" fill="#efefef">+5 ± 7</text>
+<text x="24" y="367" font-size="14" fill="#efefef"><tspan font-weight="600">Italy</tspan> · KingsRow<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="446.25" x2="461.25" y1="362" y2="362" stroke="#9c9c9c" stroke-width="2"/>
+<circle cx="453.75" cy="362" r="6" fill="#9c9c9c" stroke="#191919" stroke-width="2"/>
+<text x="471.25" y="367" font-size="13" fill="#efefef">−1 ± 6</text>
+<text x="24" y="405" font-size="14" fill="#efefef"><tspan font-weight="600">Brazil</tspan> · Soberana<tspan fill="#9c9c9c"> · 20 ms</tspan></text>
+<line x1="441.25" x2="453.75" y1="400" y2="400" stroke="#e66767" stroke-width="2"/>
+<circle cx="447.5" cy="400" r="6" fill="#e66767" stroke="#191919" stroke-width="2"/>
+<text x="463.75" y="405" font-size="13" fill="#efefef">−6 ± 5</text>
+<text x="24" y="472" font-size="12" fill="#9c9c9c">* This opponent was also the teacher of our network.</text>
 </svg>

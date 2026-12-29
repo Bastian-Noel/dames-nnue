@@ -2,11 +2,11 @@
 
 *[English version](README.md)*
 
-Six petits cerveaux pour jouer aux dames, et les moteurs qui les font tourner : cinq pays sur 64 cases, et les dames internationales sur 100 cases. Un cerveau pèse **36 Ko** sur 64 cases et **56 Ko** sur 100.
+De petits cerveaux pour jouer aux dames avec les règles de sept pays, et les moteurs qui les font tourner : cinq sur 64 cases, International et France sur 100 cases. Un cerveau pèse **36 Ko** sur 64 cases et **56 Ko** sur 100.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/fr/elo-dark.svg">
-  <img src="images/fr/elo-light.svg" alt="Elo de nos cerveaux face aux moteurs publics. Russie : +221 contre KestoG, +168 contre Kallisto. Brésil : +140 contre Kallisto, −6 contre Soberana. International : +76 contre Scan. Angleterre : +10 contre Marcher, +5 contre Checkers System Tal. Italie : −1 contre KingsRow.">
+  <img src="images/fr/elo-light.svg" alt="Elo de nos cerveaux face aux moteurs publics. Russie : +221 contre KestoG, +168 contre Kallisto. Brésil : +140 contre Kallisto, −6 contre Soberana. France : +84 contre Scan. International : +76 contre Scan. Angleterre : +10 contre Marcher, +5 contre Checkers System Tal. Italie : −1 contre KingsRow.">
 </picture>
 
 ## Les choix qui comptent
@@ -15,7 +15,7 @@ Six petits cerveaux pour jouer aux dames, et les moteurs qui les font tourner : 
 |---|---|---|
 | Taille du cerveau | **128** de large, 18 054 nombres (27 784 sur 100 cases) | 256 n'a pas donné de gain sûr et calcule moins vite |
 | Poids du fichier | **36 224 octets** (55 680 sur 100 cases) | se charge tout de suite, même sur téléphone |
-| Un cerveau par pays | 6 fichiers | les règles changent la valeur des positions |
+| Un cerveau par pays | 7 fichiers, France et International ont le même | les règles changent la valeur des positions |
 | Temps d'apprentissage | **43 min à 1 h 37** de RTX 5070 par pays | plusieurs étapes de 12 ou 18 min, avec 4 élèves à chaque fois |
 | Temps total | **1 h 05 à 2 h 50** par pays, sur un serveur loué | parties, apprentissage et matchs compris |
 | Positions apprises | 20 à 100 millions à la fois | tirées de parties entre programmes, aucune partie humaine |
@@ -32,7 +32,7 @@ Six petits cerveaux pour jouer aux dames, et les moteurs qui les font tourner : 
 | Angleterre | [`england.bin`](models/england.bin) | +164 ± 14, puis +73 ± 7 sur cette version | juste devant Marcher, égalité avec Checkers System Tal |
 | Italie | [`italy.bin`](models/italy.bin) | +246 ± 17 | égalité avec KingsRow |
 | **International**, 100 cases | [`international.bin`](models/international.bin) | plus de +557, puis +14 ± 6 | devant Scan 3.1, en parties rapides |
-| **France**, 100 cases | le même fichier, [`international.bin`](models/international.bin) | le même cerveau | devant Scan 3.1, en parties rapides |
+| **France**, 100 cases | [`france.bin`](models/france.bin) | même cerveau qu'International | devant Scan 3.1, en parties rapides |
 
 L'Elo compare ici des programmes entre eux. Ce n'est pas un classement humain. Détails et limites, en anglais : [Résultats](docs/RESULTS.md).
 
@@ -94,7 +94,7 @@ flowchart LR
 
 | Dossier | Contenu |
 |---|---|
-| [`models/`](models) | les six cerveaux |
+| [`models/`](models) | les cerveaux des sept pays |
 | [`shashki/`](shashki) | le moteur pour 64 cases, avec les règles des cinq pays |
 | [`international/`](international) | le moteur pour 100 cases, et son code d'entraînement |
 | [`browser/`](browser) | le moteur pour 64 cases en WebAssembly |

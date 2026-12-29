@@ -2,11 +2,11 @@
 
 *[Version française](README.fr.md)*
 
-Six small neural networks that play draughts (checkers), and the engines that run them: five countries on 64 squares, and international draughts on 100 squares. The networks weigh **36 KB** on 64 squares and **56 KB** on 100.
+Small neural networks that play draughts (checkers) under the rules of seven countries, and the engines that run them: five on 64 squares, International and France on 100 squares. The networks weigh **36 KB** on 64 squares and **56 KB** on 100.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/elo-dark.svg">
-  <img src="images/elo-light.svg" alt="Elo of our networks against public engines. Russia: +221 against KestoG, +168 against Kallisto. Brazil: +140 against Kallisto, −6 against Soberana. International: +76 against Scan. England: +10 against Marcher, +5 against Checkers System Tal. Italy: −1 against KingsRow.">
+  <img src="images/elo-light.svg" alt="Elo of our networks against public engines. Russia: +221 against KestoG, +168 against Kallisto. Brazil: +140 against Kallisto, −6 against Soberana. France: +84 against Scan. International: +76 against Scan. England: +10 against Marcher, +5 against Checkers System Tal. Italy: −1 against KingsRow.">
 </picture>
 
 ## The choices that matter
@@ -15,7 +15,7 @@ Six small neural networks that play draughts (checkers), and the engines that ru
 |---|---|---|
 | Network size | **128** wide, 18,054 numbers (27,784 on 100 squares) | 256 gave no certain gain and runs slower |
 | File size | **36,224 bytes** (55,680 on 100 squares) | loads at once, even on a phone |
-| One network per country | 6 files | the rules change what a position is worth |
+| One network per country | 7 files, France and International are the same | the rules change what a position is worth |
 | Learning time | **43 min to 1 h 37** of RTX 5070 per country | several steps of 12 or 18 min, with 4 students each time |
 | Total time | **1 h 05 to 2 h 50** per country, on a rented server | games, learning and matches included |
 | Positions learned | 20 to 100 million at a time | from games between programs, no human games |
@@ -32,7 +32,7 @@ Six small neural networks that play draughts (checkers), and the engines that ru
 | England | [`england.bin`](models/england.bin) | +164 ± 14, then +73 ± 7 over that version | just ahead of Marcher, level with Checkers System Tal |
 | Italy | [`italy.bin`](models/italy.bin) | +246 ± 17 | level with KingsRow |
 | **International**, 100 squares | [`international.bin`](models/international.bin) | more than +557, then +14 ± 6 | ahead of Scan 3.1, at fast time controls |
-| **France**, 100 squares | the same file, [`international.bin`](models/international.bin) | the same network | ahead of Scan 3.1, at fast time controls |
+| **France**, 100 squares | [`france.bin`](models/france.bin) | same network as International | ahead of Scan 3.1, at fast time controls |
 
 Elo compares programs with each other here. It is not a human rating. Details and limits: [Results](docs/RESULTS.md).
 
@@ -94,7 +94,7 @@ flowchart LR
 
 | Folder | Content |
 |---|---|
-| [`models/`](models) | the six networks |
+| [`models/`](models) | the networks of the seven countries |
 | [`shashki/`](shashki) | the engine for 64 squares, with the rules of the five countries |
 | [`international/`](international) | the engine for 100 squares, and its training code |
 | [`browser/`](browser) | the engine for 64 squares in WebAssembly |
