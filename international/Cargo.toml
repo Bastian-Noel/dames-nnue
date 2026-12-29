@@ -1,0 +1,44 @@
+[package]
+name = "draughts10"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "International draughts on 100 squares: the shashki engine carried over to 64-bit boards"
+license = "MIT"
+
+[lib]
+name = "draughts10"
+path = "src/lib.rs"
+
+[[bin]]
+name = "draughts10"
+path = "src/main.rs"
+
+[[bin]]
+name = "selfplay10"
+path = "src/selfplay/main.rs"
+required-features = ["visited"]
+
+[features]
+# `Engine::visited`, for the generator of training data.
+visited = []
+
+[dependencies]
+
+[lints.rust]
+missing_debug_implementations = "allow"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = "line-tables-only"
+
+[profile.dev]
+opt-level = 2
+
+[profile.test]
+opt-level = 3
+debug-assertions = true
+overflow-checks = true

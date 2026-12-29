@@ -12,9 +12,11 @@ flowchart TD
   Z2[From scratch] --> A[England]
   A --> I[Italy]
   M[Marcher, MIT] -.helps.-> A
+  Z3[From scratch] --> N[International]
+  S[Scan, GPL-3] -.teaches.-> N
 ```
 
-Solid line: the network it started from. Dotted line: a stronger program whose games or scores served as examples. Italy started from the first English version, before the help of Marcher.
+Solid line: the network it started from. Dotted line: a stronger program whose games or scores served as examples. Italy started from the first English version, before the help of Marcher. International learned from games played by Scan and from our own games scored by Scan.
 
 ## The main steps
 
@@ -28,7 +30,7 @@ Three students start from the champion, some learning faster than others, and on
 
 ## Time per country
 
-Steps without a gain are included. The total time runs from the first game to the last match. The countries shared one server (128 threads, 6 RTX 5070): alone, a country would be faster.
+Steps without a gain are included. The total time runs from the first game to the last match. England then had one more round with Marcher that brought nothing, not counted here. The countries shared one server (128 threads, 6 RTX 5070): alone, a country would be faster.
 
 | Country | Learning steps | Graphics card time | Total time |
 |---|---|---|---|
@@ -37,6 +39,7 @@ Steps without a gain are included. The total time runs from the first game to th
 | Spain | 18 + 12 + 12 min | 43 min | 2 h |
 | Italy | 4 × 12 min | 49 min | 1 h 40 |
 | England | 2 × 12 min, then 4 × 18 min at the same time | 1 h 37 | 2 h 50 |
+| International | 18 min, then 3 × 18 min at the same time | 1 h 13 | 1 h 30 |
 
 Not counted: the first Brazilian version, made earlier on a PC, and the networks that other countries started from.
 
@@ -51,7 +54,8 @@ Gain over the previous champion, over 2,000 games.
 | Spain | +73 ± 6 | **+9 ± 5** | +3 ± 4, stop | |
 | Italy | +115 ± 8 | +35 ± 7 | **+23 ± 7** | −11 ± 6, stop |
 | England | +180 ± 11, against the formula | 0 ± 7, stop | | |
-| England, with Marcher | | **+73 ± 7** | | |
+| England, with Marcher | | **+73 ± 7** | −1 ± 6, stop | |
+| International, with Scan | more than +557, against the formula | **+14 ± 6** | not played | |
 
 In bold, the published network. The formula is the engine's hand-written evaluation, without a network.
 
@@ -62,6 +66,7 @@ In bold, the published network. The formula is the engine's hand-written evaluat
 - **Larger is not better**: at 256 wide the network judges better, but the engine searches about 10% fewer positions.
 - **Learning for 12 min instead of 6 barely helps**: +5 ± 4.5 Elo, measured on Brazil.
 - **A teacher unblocks a country that has stopped**: England no longer improved alone. The best student learned from a mix of its own scores and those of the teacher.
+- **A student can pass its teacher**: International learned from Scan and beats it at 20 and 100 ms per move.
 
 ## Train your own
 
@@ -83,6 +88,14 @@ python lab/recipe.py --data data.json --out new.bin --seconds 720
 ```
 
 `--network models/brazil.bin` makes a network play instead of the formula. The settings in `recipe.py` are those of the original project, not the full list of ours.
+
+For 100 squares, the same steps with the code in `international/`:
+
+```
+cargo build --release --features visited --manifest-path international/Cargo.toml
+./international/target/release/selfplay10 generate --out positions.bin --positions 20000000 --nodes 5000 --threads 16 --seed 1 --visited 1
+python international/lab/recipe.py --data data.json --out new.bin --seconds 1080
+```
 
 To compare two networks:
 

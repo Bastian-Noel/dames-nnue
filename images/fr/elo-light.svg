@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 374" width="840" height="374" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<rect width="840" height="374" rx="8" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" width="840" height="450" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="840" height="450" rx="8" fill="#ffffff"/>
 <text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Face aux moteurs publics</text>
 <text x="24" y="54" font-size="13" fill="#666666">Elo de nos cerveaux, avec la marge à 95 %. À droite de zéro : nous sommes plus forts.</text>
-<line x1="330.0" x2="330.0" y1="74" y2="312" stroke="#e7e7e7" stroke-width="1"/>
-<text x="330.0" y="332" font-size="12" text-anchor="middle" fill="#666666">−100</text>
-<line x1="455.0" x2="455.0" y1="74" y2="312" stroke="#666666" stroke-width="1"/>
-<text x="455.0" y="332" font-size="12" text-anchor="middle" fill="#666666">0</text>
-<line x1="580.0" x2="580.0" y1="74" y2="312" stroke="#e7e7e7" stroke-width="1"/>
-<text x="580.0" y="332" font-size="12" text-anchor="middle" fill="#666666">+100</text>
-<line x1="705.0" x2="705.0" y1="74" y2="312" stroke="#e7e7e7" stroke-width="1"/>
-<text x="705.0" y="332" font-size="12" text-anchor="middle" fill="#666666">+200</text>
+<line x1="330.0" x2="330.0" y1="74" y2="388" stroke="#e7e7e7" stroke-width="1"/>
+<text x="330.0" y="408" font-size="12" text-anchor="middle" fill="#666666">−100</text>
+<line x1="455.0" x2="455.0" y1="74" y2="388" stroke="#666666" stroke-width="1"/>
+<text x="455.0" y="408" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="580.0" x2="580.0" y1="74" y2="388" stroke="#e7e7e7" stroke-width="1"/>
+<text x="580.0" y="408" font-size="12" text-anchor="middle" fill="#666666">+100</text>
+<line x1="705.0" x2="705.0" y1="74" y2="388" stroke="#e7e7e7" stroke-width="1"/>
+<text x="705.0" y="408" font-size="12" text-anchor="middle" fill="#666666">+200</text>
 <text x="24" y="101" font-size="14" fill="#191919"><tspan font-weight="600">Russie</tspan> · KestoG 1.4<tspan fill="#666666"> · 20 ms</tspan></text>
 <line x1="717.5" x2="745.0" y1="96" y2="96" stroke="#2a78d6" stroke-width="2"/>
 <circle cx="731.25" cy="96" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
@@ -22,17 +22,25 @@
 <line x1="608.75" x2="651.25" y1="172" y2="172" stroke="#2a78d6" stroke-width="2"/>
 <circle cx="630.0" cy="172" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
 <text x="661.25" y="177" font-size="13" fill="#191919">+140 ± 17</text>
-<text x="24" y="215" font-size="14" fill="#191919"><tspan font-weight="600">Italie</tspan> · KingsRow<tspan fill="#666666"> · 20 ms</tspan></text>
-<line x1="446.25" x2="461.25" y1="210" y2="210" stroke="#666666" stroke-width="2"/>
-<circle cx="453.75" cy="210" r="6" fill="#666666" stroke="#ffffff" stroke-width="2"/>
-<text x="471.25" y="215" font-size="13" fill="#191919">−1 ± 6</text>
-<text x="24" y="253" font-size="14" fill="#191919"><tspan font-weight="600">Brésil</tspan> · Soberana<tspan fill="#666666"> · 20 ms</tspan></text>
-<line x1="441.25" x2="453.75" y1="248" y2="248" stroke="#d03b3b" stroke-width="2"/>
-<circle cx="447.5" cy="248" r="6" fill="#d03b3b" stroke="#ffffff" stroke-width="2"/>
-<text x="463.75" y="253" font-size="13" fill="#191919">−6 ± 5</text>
-<text x="24" y="291" font-size="14" fill="#191919"><tspan font-weight="600">Angleterre*</tspan> · Checkers System Tal<tspan fill="#666666"> · 20 ms</tspan></text>
-<line x1="365.0" x2="385.0" y1="286" y2="286" stroke="#d03b3b" stroke-width="2"/>
-<circle cx="375.0" cy="286" r="6" fill="#d03b3b" stroke="#ffffff" stroke-width="2"/>
-<text x="395.0" y="291" font-size="13" fill="#191919">−64 ± 8</text>
-<text x="24" y="358" font-size="12" fill="#666666">* Mesuré avec la version anglaise précédente. La version publiée la bat de 73 ± 7 Elo.</text>
+<text x="24" y="215" font-size="14" fill="#191919"><tspan font-weight="600">International*</tspan> · Scan 3.1<tspan fill="#666666"> · 20 ms</tspan></text>
+<line x1="536.25" x2="563.75" y1="210" y2="210" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="550.0" cy="210" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text x="573.75" y="215" font-size="13" fill="#191919">+76 ± 11</text>
+<text x="24" y="253" font-size="14" fill="#191919"><tspan font-weight="600">Angleterre*</tspan> · Marcher<tspan fill="#666666"> · 20 ms</tspan></text>
+<line x1="460.0" x2="475.0" y1="248" y2="248" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="467.5" cy="248" r="6" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text x="485.0" y="253" font-size="13" fill="#191919">+10 ± 6</text>
+<text x="24" y="291" font-size="14" fill="#191919"><tspan font-weight="600">Angleterre</tspan> · Checkers System Tal<tspan fill="#666666"> · 20 ms</tspan></text>
+<line x1="452.5" x2="470.0" y1="286" y2="286" stroke="#666666" stroke-width="2"/>
+<circle cx="461.25" cy="286" r="6" fill="#666666" stroke="#ffffff" stroke-width="2"/>
+<text x="480.0" y="291" font-size="13" fill="#191919">+5 ± 7</text>
+<text x="24" y="329" font-size="14" fill="#191919"><tspan font-weight="600">Italie</tspan> · KingsRow<tspan fill="#666666"> · 20 ms</tspan></text>
+<line x1="446.25" x2="461.25" y1="324" y2="324" stroke="#666666" stroke-width="2"/>
+<circle cx="453.75" cy="324" r="6" fill="#666666" stroke="#ffffff" stroke-width="2"/>
+<text x="471.25" y="329" font-size="13" fill="#191919">−1 ± 6</text>
+<text x="24" y="367" font-size="14" fill="#191919"><tspan font-weight="600">Brésil</tspan> · Soberana<tspan fill="#666666"> · 20 ms</tspan></text>
+<line x1="441.25" x2="453.75" y1="362" y2="362" stroke="#d03b3b" stroke-width="2"/>
+<circle cx="447.5" cy="362" r="6" fill="#d03b3b" stroke="#ffffff" stroke-width="2"/>
+<text x="463.75" y="367" font-size="13" fill="#191919">−6 ± 5</text>
+<text x="24" y="434" font-size="12" fill="#666666">* Cet adversaire a aussi été le professeur de notre cerveau.</text>
 </svg>

@@ -9,12 +9,15 @@
 | Champion 5, same project | MIT | played example games for Russia and Brazil |
 | [Public positions](https://www.kaggle.com/datasets/dromix/russian-draughts-self-play-positions), same project | MIT | part of the positions learned by Russia |
 | [Marcher](https://github.com/Stermere/Checkers-Engine), Collin Kees | MIT | scored positions for England |
+| [Scan 3.1](https://github.com/rhalbersma/scan), Fabien Letouzey | GPL-3 | teacher of International: its games, and its scores of our positions |
 
-Our changes to the engine: the rules of Brazil, Spain, England and Italy, and their tests. To the training code: starting again from an existing network.
+Our changes to the engine: the rules of Brazil, Spain, England and Italy, and their tests. To the training code: starting again from an existing network. The engine in `international/` is the same search and network carried over to 100 squares.
+
+Scan ran as a separate program. None of its code, weights or games are in this repository, but International learned from it from the start.
 
 ## What only served to measure strength
 
-No code, no score and no game from these engines went into the five networks published here.
+No code, no score and no game from these engines went into the networks published here.
 
 | Engine | Author | Country |
 |---|---|---|

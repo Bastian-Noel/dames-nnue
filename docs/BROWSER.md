@@ -1,6 +1,6 @@
 # In the browser
 
-The engine compiles to a small WebAssembly module. The network is a file of its own, given by the page.
+The engine for 64 squares compiles to a small WebAssembly module. There is no browser version for 100 squares yet. The network is a file of its own, given by the page.
 
 ```
 rustup target add wasm32-unknown-unknown
@@ -32,4 +32,6 @@ Little-endian, 36,224 bytes.
 | Columns | 128 × 128 integers of 16 bits, scale 181 |
 | Biases | 128 integers of 16 bits, scale 181 |
 | Output | 6 × 2 × 128 integers of 16 bits, scale 128 |
-| Output biases | 6 integers of 32 bits |
+| Output biases | 6 integers of 32 bits, then 40 empty bytes |
+
+On 100 squares: 55,680 bytes, header `D10N0001`, 200 inputs and 8 output sets.
